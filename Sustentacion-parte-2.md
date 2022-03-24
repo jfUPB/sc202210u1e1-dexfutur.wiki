@@ -18,7 +18,7 @@
 
 
    {
-        scanf("%s",letra);
+     scanf("%s",letra);
 
         /*          
          @24576
