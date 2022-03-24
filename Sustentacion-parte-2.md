@@ -1,13 +1,13 @@
-    char letra;
+  **  char letra;**
      /*          
        @24576
      */
-    int cont =16384;
+  **  int cont =16384;**
      /*
        @16384
      */
 
-    while(true)
+**    while(true)**
     /*
      @25
      D;JNE
@@ -15,13 +15,13 @@
      D;JNE
     */  {
 
-     scanf("%s",letra);
+    ** scanf("%s",letra);**
         /*          
          @24576
          D=M
        */
 
-      while(letra == 'F' && cont < 24576)
+   **   while(letra == 'F' && cont < 24576)**
       /*
        @70
        D=D-A
@@ -32,12 +32,12 @@
       */
 
       {         
-        // RAM [cont] = -1
+      **  // RAM [cont] = -1**
         /*
          @16384
          M=-1
         */
-        cont ++;
+      **  cont ++;**
         /*
          @1
          M=A
@@ -49,10 +49,10 @@
          A=D
          M=-1
         */
-        scanf("%s",letra);      
+       ** scanf("%s",letra); **     
       }
 
-     while(letra == 'C' && cont > 16384)
+    ** while(letra == 'C' && cont > 16384)**
       /*
        @67
        D=D-A
@@ -63,12 +63,12 @@
      */
 
       {
-        // RAM [cont] = 0
+       ** // RAM [cont] = 0**
        /*
          @16384 
          M=0
        */
-        cont --;
+       ** cont --;**
        /*
          @1
          M=A
@@ -80,6 +80,6 @@
          A=D
          M=0
        */
-        scanf("%s",letra);
+       ** scanf("%s",letra);**
       }
  }
