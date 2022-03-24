@@ -12,10 +12,9 @@
      @25
      D;JNE
      @0
-
      D;JNE
-    */
- {
+    */ 
+{
 
      scanf("%s",letra);
         /*          
