@@ -15,9 +15,7 @@
 
      D;JNE
     */
-
-
-   {
+ {
      scanf("%s",letra);
 
         /*          
