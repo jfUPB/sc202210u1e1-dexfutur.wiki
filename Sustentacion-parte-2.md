@@ -13,6 +13,7 @@
      @0
      D;JNE
     */
+
    {
         scanf("%s",letra);
         /*          
@@ -28,6 +29,7 @@
       @10
       0;JMP
       */
+
       {         
         // RAM [cont] = -1
         /*
@@ -48,6 +50,7 @@
         */
         scanf("%s",letra);      
       }
+
      while(letra == 'C' && cont > 16384)
       /*
       @67
@@ -57,6 +60,7 @@
       @35
       0;JMP
      */
+
       {
         // RAM [cont] = 0
        /*
