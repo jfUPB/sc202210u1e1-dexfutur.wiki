@@ -7,17 +7,19 @@
      @16384
      */
 
-   while(true)
+    while(true)
     /*
      @25
      D;JNE
      @0
+
      D;JNE
     */
 
 
    {
         scanf("%s",letra);
+
         /*          
          @24576
          D=M
