@@ -6,6 +6,7 @@
      /*
      @16384
      */
+
    while(true)
     /*
      @25
@@ -14,12 +15,14 @@
      D;JNE
     */
 
+
    {
         scanf("%s",letra);
         /*          
          @24576
          D=M
        */
+
       while(letra == 'F' && cont < 24576)
       /*
       @70
